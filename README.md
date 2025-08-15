@@ -26,4 +26,17 @@ What are the most popular courses by level?
 Which courses were published in a specific year (e.g., 2015)?
 What are the most affordable Graphic Design courses?
 
+# Technologies Used
+Python 
+pandas
+numpy
+seaborn
+matplotlib
+
+# Sample Insights
+Web Development has the highest number of courses.
+Courses like The Web Developer Bootcamp and The Complete Web Developer Course 2.0 are among the top-selling.
+Many free courses have high subscriber counts, especially in Web Development.
+Python-related courses span multiple subjects and levels.
+
 <img width="1314" height="674" alt="Complete Project SC" src= https://github.com/Ashishhhh2/Data-Analyst-Udemy-Course-Dataset/blob/main/Udemy%20Course%20Dataset.png/>
